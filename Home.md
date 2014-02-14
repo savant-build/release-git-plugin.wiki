@@ -1,13 +1,35 @@
 The Release Git plugin allows you to perform a full release of a project stored in a Git repository. This plugin has no settings. Everything that is required to release a Git project comes from the .git directory or the project build file.
 
+# Loading the Plugin
+
+Here is how you load this plugin:
+
+```groovy
+release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.1.0")
+```
+
+
 # The Release Process
 
+This plugin takes a number of steps to perform a full release of a project. Here are the steps:
+
+1. Check for dependencies on integration builds of other projects, libraries, etc.
+2. Check for plugins that are integration builds
+3. Ensure the project is a Git project
+4. Perform a **git pull**
+5. Ensure the project has no local changes
+6. Ensure the project changes have been pushed to the remote
+7. Ensure there isn't a tag in the Git repository for the version being released
+8. Creates a tag whose name is the version being released (i.e. 1.0.8)
+9. Publishes the project's artifacts (publications) using the publishWorkflow of the project
+
+After the release is completed, you should have a Git tag and the project's artifacts should be publish to a Savant repository.
 
 
 # Executing Tests
 
-This plugin provides a single method to run the tests. Here's how you use this plugin:
+This plugin provides a single method to perform the release. Here is how you call this method:
 
 ```groovy
-groovyTestNG.test()
+release.release()
 ```
