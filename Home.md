@@ -1,9 +1,11 @@
+# Release Git Plugin
+
 The Release Git plugin allows you to perform a full release of a project stored in a Git repository. This plugin has no settings. Everything that is required to release a Git project comes from the .git directory or the project build file.
 
 **LATEST VERSION: 0.2.0**
 
 
-# Loading the Plugin
+## Loading the Plugin
 
 Here is how you load this plugin:
 
@@ -12,7 +14,7 @@ release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.2.0")
 ```
 
 
-# The Release Process
+## The Release Process
 
 This plugin takes a number of steps to perform a full release of a project. Here are the steps:
 
@@ -30,7 +32,7 @@ This plugin takes a number of steps to perform a full release of a project. Here
 After the release is completed, you should have a Git tag and the project's artifacts should be publish to a Savant repository.
 
 
-# Executing Tests
+## Executing Tests
 
 This plugin provides a single method to perform the release. Here is how you call this method:
 
