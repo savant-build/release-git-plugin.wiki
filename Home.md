@@ -2,7 +2,9 @@
 
 The Release Git plugin allows you to perform a full release of a project stored in a Git repository. This plugin has no settings. Everything that is required to release a Git project comes from the .git directory or the project build file.
 
-**LATEST VERSION: 0.2.0**
+**LATEST VERSION: 0.3.0**
+
+**NOTE:** _The 0.3.0 version of this plugin is only compatible with Savant version 0.3.0 or higher. If you are running Savant version 0.2.x, use the 0.2.0 version of this plugin._
 
 
 ## Loading the Plugin
@@ -10,7 +12,7 @@ The Release Git plugin allows you to perform a full release of a project stored 
 Here is how you load this plugin:
 
 ```groovy
-release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.2.0")
+release = loadPlugin(id: "org.savantbuild.plugin:release-git:0.3.0")
 ```
 
 
