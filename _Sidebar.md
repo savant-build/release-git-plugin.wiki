@@ -1,5 +1,5 @@
 ### Main Docs
 
 * [[Home]]
-* [JavaDoc](https://inversoft.github.io/savant-release-git-plugin/index.html)
+* [JavaDoc](http://www.inversoft.org/savant-release-git-plugin/)
 * [Main Savant Build Docs](https://github.com/inversoft/savant-core/wiki)
